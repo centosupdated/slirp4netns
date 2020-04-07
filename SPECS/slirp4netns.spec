@@ -4,12 +4,13 @@
 
 Name: slirp4netns
 Version: 0.4.2
-Release: 2.git%{shortcommit0}%{?dist}
+Release: 3.git%{shortcommit0}%{?dist}
 Summary: slirp for network namespaces
 License: GPLv2
 URL: %{git0}
 Source0: %{git0}/archive/%{commit0}/%{name}-%{shortcommit0}.tar.gz
 Patch0: slirp4netns-CVE-2020-7039.patch
+Patch1: slirp4netns-CVE-2020-8608.patch
 BuildRequires: autoconf
 BuildRequires: automake
 BuildRequires: gcc
@@ -57,6 +58,10 @@ make DESTDIR=%{buildroot} install install-man
 %{_mandir}/man1/%{name}.1.gz
 
 %changelog
+* Thu Feb 06 2020 Jindrich Novy <jnovy@redhat.com> - 0.4.2-3.git21fdece
+- Fix CVE-2020-8608
+- Related: RHELPLAN-25138
+
 * Thu Jan 16 2020 Jindrich Novy <jnovy@redhat.com> - 0.4.2-2.git21fdece
 - Fix CVE-2020-7039.
 - Related: RHELPLAN-25138
