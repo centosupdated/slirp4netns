@@ -60,23 +60,25 @@ make DESTDIR=%{buildroot} install install-man
 %changelog
 * Thu Feb 06 2020 Jindrich Novy <jnovy@redhat.com> - 0.4.2-3.git21fdece
 - Fix CVE-2020-8608
-- Related: RHELPLAN-25138
+- Resolves: #1798979
 
 * Thu Jan 16 2020 Jindrich Novy <jnovy@redhat.com> - 0.4.2-2.git21fdece
 - Fix CVE-2020-7039.
-- Related: RHELPLAN-25138
+Resolves: #1791576
 
 * Mon Nov 25 2019 Jindrich Novy <jnovy@redhat.com> - 0.4.2-1.git21fdece
 - update to latest 0.4.2, fixes bug 1763454
-- Related: RHELPLAN-25138
+- Related: RHELPLAN-25139
 
 * Thu Oct 31 2019 Jindrich Novy <jnovy@redhat.com> - 0.4.0-2
 - add new BR: libseccomp-devel
+- Related: #1766774
 
 * Wed Oct 30 2019 Jindrich Novy <jnovy@redhat.com> - 0.4.0-1
 - update to v.0.4.0
 - sync with fedora spec
 - drop applied CVE-2019-14378 patch
+- Resolves: #1766774
 
 * Thu Sep 26 2019 Jindrich Novy <jnovy@redhat.com> - 0.3.0-4
 - Fix CVE-2019-14378 (#1755595).
