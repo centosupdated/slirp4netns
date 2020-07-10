@@ -1,7 +1,7 @@
 %global git0 https://github.com/rootless-containers/%{name}
 
 Name: slirp4netns
-Version: 1.0.1
+Version: 1.1.1
 Release: 1%{?dist}
 Summary: slirp for network namespaces
 License: GPLv2
@@ -55,6 +55,14 @@ make DESTDIR=%{buildroot} install install-man
 %{_mandir}/man1/%{name}.1.gz
 
 %changelog
+* Fri Jun 05 2020 Jindrich Novy <jnovy@redhat.com> - 1.1.1-1
+- update to https://github.com/rootless-containers/slirp4netns/releases/tag/v1.1.1
+- Related: #1821193
+
+* Fri Jun 05 2020 Jindrich Novy <jnovy@redhat.com> - 1.1.0-1
+- update to https://github.com/rootless-containers/slirp4netns/releases/tag/v1.1.0
+- Related: #1821193
+
 * Tue May 12 2020 Jindrich Novy <jnovy@redhat.com> - 1.0.1-1
 - update to https://github.com/rootless-containers/slirp4netns/archive/v1.0.1.tar.gz
 - Related: #1821193
