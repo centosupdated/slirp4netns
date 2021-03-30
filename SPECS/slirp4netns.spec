@@ -4,7 +4,7 @@
 
 Name: slirp4netns
 Version: 0.1
-Release: 4.dev.git%{shortcommit0}%{?dist}
+Release: 5.dev.git%{shortcommit0}%{?dist}
 # no go-md2man in ix86 and ppc64
 ExcludeArch: %{ix86} ppc64
 Summary: slirp for network namespaces
@@ -57,12 +57,16 @@ make DESTDIR=%{buildroot} install install-man
 %{_mandir}/man1/%{name}.1.gz
 
 %changelog
-* Thu Jan 16 2020 Jindrich Novy <jnovy@redhat.com> - 0.1-4.dev.gitc4e1bc5
+* Thu Jan 16 2020 Jindrich Novy <jnovy@redhat.com> - 0.1-5.dev.gitc4e1bc5
 - backport fix for CVE-2020-7039
-- Resolves: #1791577
+- Resolves: #1791578
+
+* Thu Nov 28 2019 Jindrich Novy <jnovy@redhat.com> - 0.1-4.dev.gitc4e1bc5
+- actually add CVE-2019-14378 patch to dist-git
+- Related: RHELPLAN-25139
 
 * Fri Sep 27 2019 Jindrich Novy <jnovy@redhat.com> - 0.1-3.dev.gitc4e1bc5
-- Fix CVE-2019-14378 (#1755595).
+- Fix CVE-2019-14378 (#1768394).
 
 * Fri Nov 16 2018 Frantisek Kluknavsky <fkluknav@redhat.com> - 0.1-2.dev.gitc4e1bc5
 - changed summary
