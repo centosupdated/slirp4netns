@@ -62,25 +62,25 @@ make DESTDIR=%{buildroot} install install-man
 * Fri Dec 04 2020 Jindrich Novy <jnovy@redhat.com> - 1.1.8-1
 - update to
   https://github.com/rootless-containers/slirp4netns/releases/tag/v1.1.8
-- Related: #1888571
+- Related: #1883490
 
 * Thu Dec 03 2020 Jindrich Novy <jnovy@redhat.com> - 1.1.7-2
 - exclude i686 because of build failures
-- Related: #1888571
+- Related: #1883490
 
 * Thu Nov 26 2020 Jindrich Novy <jnovy@redhat.com> - 1.1.7-1
 - update to
   https://github.com/rootless-containers/slirp4netns/releases/tag/v1.1.7
-- Related: #1888571
+- Related: #1883490
 
 * Mon Nov 09 2020 Jindrich Novy <jnovy@redhat.com> - 1.1.6-2
 - - be sure to harden the linked binary
-- Related: #1888571
+- Related: #1883490
 
 * Thu Nov 05 2020 Jindrich Novy <jnovy@redhat.com> - 1.1.6-1
 - update to
   https://github.com/rootless-containers/slirp4netns/releases/tag/v1.1.6
-- Related: #1888571
+- Related: #1883490
 
 * Tue Aug 11 2020 Jindrich Novy <jnovy@redhat.com> - 1.1.4-2
 - use proper CFLAGS
