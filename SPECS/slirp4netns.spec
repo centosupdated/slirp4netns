@@ -2,13 +2,14 @@
 
 Name: slirp4netns
 Version: 1.1.8
-Release: 1%{?dist}
+Release: 2%{?dist}
 Summary: slirp for network namespaces
 License: GPLv2
 URL: %{git0}
 # build fails on i686 with: No matching package to install: 'go-md2man'
 ExcludeArch: i686
 Source0: %{git0}/archive/v%{version}.tar.gz
+Patch0: 1.1.8-0001-Replace-deprecated-inet_ntoa-with-safer-inet_ntop.patch
 BuildRequires: autoconf
 BuildRequires: automake
 BuildRequires: gcc
@@ -59,6 +60,10 @@ make DESTDIR=%{buildroot} install install-man
 %{_mandir}/man1/%{name}.1.gz
 
 %changelog
+* Tue Feb 15 2022 Jindrich Novy <jnovy@redhat.com> - 1.1.8-2
+- fix gating - don't use insecure functions - thanks to Marc-André Lureau
+- Related: #2001445
+
 * Fri Dec 04 2020 Jindrich Novy <jnovy@redhat.com> - 1.1.8-1
 - update to
   https://github.com/rootless-containers/slirp4netns/releases/tag/v1.1.8
