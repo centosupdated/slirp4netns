@@ -2,7 +2,7 @@
 
 Name: slirp4netns
 Version: 1.2.0
-Release: 2%{?dist}
+Release: 3%{?dist}
 Summary: slirp for network namespaces
 License: GPLv2
 URL: %{git0}
@@ -59,6 +59,10 @@ make DESTDIR=%{buildroot} install install-man
 %{_mandir}/man1/%{name}.1.gz
 
 %changelog
+* Thu Feb 16 2023 Jindrich Novy <jnovy@redhat.com> - 1.2.0-3
+- rebuild
+- Resolves: #2129078
+
 * Wed May 11 2022 Jindrich Novy <jnovy@redhat.com> - 1.2.0-2
 - BuildRequires: /usr/bin/go-md2man
 - Related: #2061316
